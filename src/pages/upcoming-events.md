@@ -12,4 +12,7 @@ blocks:
   - type: heading
     align: left
     text: Interested in joining as a Crafter...email bbpholliston@gmail.com
+  - type: image
+    width: normal
+    image: /assets/images/blessed-beginnings-holiday-fundraiser.png
 ---
