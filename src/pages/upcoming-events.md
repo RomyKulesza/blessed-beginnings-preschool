@@ -1,13 +1,13 @@
 ---
 title: Upcoming Events
-subtitle: "Aesop's Fable Fundraiser...Thursday, October 29th "
+subtitle: "Holiday Maker's Market...Sunday, December 13th "
 heroColor: blue
 showInNav: true
 navOrder: 10
 blocks:
   - type: image
     width: normal
-    image: https://cdn.shopify.com/s/files/1/0078/1906/7459/files/AF_-_0626Banner_71da577c-4182-40b2-98af-99c9ffe8ad9c_large.png?v=1562369849
+    image: /assets/images/blessed-beginnings-holiday-fundraiser.png
     alt: ""
     caption: "            "
   - type: heading
