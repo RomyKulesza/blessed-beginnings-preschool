@@ -7,7 +7,7 @@ navOrder: 10
 blocks:
   - type: image
     width: normal
-    image: https://1drv.ms/w/c/fb35b382479ad321/IQDKFkFBHhPKR7zcxbWxEd4KAVKBMghuaxH4k06KvgeXSec?e=Pr9W8l
+    image: https://1drv.ms/w/c/fb35b382479ad321/IQDKFkFBHhPKR7zcxbWxEd4KAVKBMghuaxH4k06KvgeXSec?e=znUrk4
   - type: text
     body: JOIN US for an afternoon of handmade goods, a RAFFLE and light
       refreshments. There's something for everyone!
