@@ -7,7 +7,7 @@ navOrder: 10
 blocks:
   - type: image
     width: normal
-    image: /assets/images/blessed-beginnings-holiday-fundraiser.png
+    image: file:///C:/Users/romyk/OneDrive/Desktop/BBP%20Holiday%20Market%20Flyer.pdf
   - type: text
     body: JOIN US for an afternoon of handmade goods, a RAFFLE and light
       refreshments. There's something for everyone!
