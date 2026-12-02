@@ -14,5 +14,5 @@ blocks:
       Interested in joining us as a Crafter? Email bbpholliston@gmail.com for information
   - type: image
     width: normal
-    image: /assets/images/blessed-beginnings-holiday-fundraiser.png
+    image: /assets/images/save-the-date-2.jpg
 ---
