@@ -7,7 +7,7 @@ navOrder: 10
 blocks:
   - type: image
     width: normal
-    image: https://1drv.ms/b/c/fb35b382479ad321/IQBbZbzA7XuXSJo82N8XtWtpAV6thMlzIatpQrutbjiLJIg?e=S7wEvy
+    image: /assets/images/blessed-beginnings-holiday-fundraiser.png
   - type: text
     body: JOIN US for an afternoon of handmade goods, a RAFFLE and light
       refreshments. There's something for everyone!
