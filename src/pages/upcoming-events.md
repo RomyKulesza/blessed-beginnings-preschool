@@ -7,7 +7,7 @@ navOrder: 10
 blocks:
   - type: image
     width: normal
-    image: file:///C:/Users/romyk/OneDrive/Desktop/BBP%20Holiday%20Market%20Flyer.pdf
+    image: https://1drv.ms/b/c/fb35b382479ad321/IQBbZbzA7XuXSJo82N8XtWtpAV6thMlzIatpQrutbjiLJIg?e=S7wEvy
   - type: text
     body: JOIN US for an afternoon of handmade goods, a RAFFLE and light
       refreshments. There's something for everyone!
