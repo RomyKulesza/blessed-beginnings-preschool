@@ -1,18 +1,13 @@
 ---
 title: Upcoming Events
-subtitle: "Holiday Maker's Market...Sunday, December 13th "
+subtitle: ""
 heroColor: blue
 showInNav: true
 navOrder: 10
 blocks:
   - type: text
-    body: >-
-      JOIN US for an afternoon of handmade goods, a RAFFLE and light
-      refreshments. There's something for everyone!
-
-
-      Interested in joining us as a Crafter? Email bbpholliston@gmail.com for information
+    body: STAY TUNED...our annual FLAPJACK Fundraiser is coming in February!
   - type: image
     width: normal
-    image: /assets/images/holiday-market.jpg
+    image: /assets/images/logo.png
 ---
